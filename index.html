@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Calculator</title>
+</head>
+<body bgcolor="#dbeafe">
+  <center>
+    <h1><font color="#1e3a8a">🧮 My Calculator</font></h1>
+
+    <table bgcolor="#1e3a8a" cellpadding="8" cellspacing="4">
+      <tr>
+        <td colspan="4" bgcolor="#ffffff" align="right">
+          <font size="2" color="#6b7280" id="message">&nbsp;</font><br>
+          <font size="7" id="screen">0</font>
+        </td>
+      </tr>
+      <tr align="center">
+        <td><button onclick="clearAll()"><font size="5">C</font></button></td>
+        <td><button onclick="backspace()"><font size="5">⌫</font></button></td>
+        <td><button onclick="percent()"><font size="5">%</font></button></td>
+        <td><button onclick="pressOperator('÷')"><font size="5">÷</font></button></td>
+      </tr>
+      <tr align="center">
+        <td><button onclick="squareRoot()"><font size="5">√</font></button></td>
+        <td><button onclick="square()"><font size="5">x²</font></button></td>
+        <td><button onclick="pressOperator('^')"><font size="5">xʸ</font></button></td>
+        <td><button onclick="pressOperator('×')"><font size="5">×</font></button></td>
+      </tr>
+      <tr align="center">
+        <td><button onclick="pressNumber('7')"><font size="5">7</font></button></td>
+        <td><button onclick="pressNumber('8')"><font size="5">8</font></button></td>
+        <td><button onclick="pressNumber('9')"><font size="5">9</font></button></td>
+        <td><button onclick="pressOperator('-')"><font size="5">−</font></button></td>
+      </tr>
+      <tr align="center">
+        <td><button onclick="pressNumber('4')"><font size="5">4</font></button></td>
+        <td><button onclick="pressNumber('5')"><font size="5">5</font></button></td>
+        <td><button onclick="pressNumber('6')"><font size="5">6</font></button></td>
+        <td><button onclick="pressOperator('+')"><font size="5">+</font></button></td>
+      </tr>
+      <tr align="center">
+        <td><button onclick="pressNumber('1')"><font size="5">1</font></button></td>
+        <td><button onclick="pressNumber('2')"><font size="5">2</font></button></td>
+        <td><button onclick="pressNumber('3')"><font size="5">3</font></button></td>
+        <td rowspan="2"><button onclick="pressEquals()"><font size="7">=</font></button></td>
+      </tr>
+      <tr align="center">
+        <td><button onclick="changeSign()"><font size="5">±</font></button></td>
+        <td><button onclick="pressNumber('0')"><font size="5">0</font></button></td>
+        <td><button onclick="pressDot()"><font size="5">.</font></button></td>
+      </tr>
+    </table>
+
+    <h3>History</h3>
+    <div id="history">No calculations yet</div>
+  </center>
+
+  <script src="script.js" onerror="document.getElementById('message').textContent = 'script.js not found'"></script>
+</body>
+</html>
